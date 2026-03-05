@@ -1,0 +1,14 @@
+C:\Users\miese\Documents\DepreciacionAppp\bin\Debug\net9.0\DepreciacionAppp.deps.json
+C:\Users\miese\Documents\DepreciacionAppp\bin\Debug\net9.0\DepreciacionAppp.dll
+C:\Users\miese\Documents\DepreciacionAppp\bin\Debug\net9.0\DepreciacionAppp.pdb
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.AssemblyInfoInputs.cache
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.AssemblyInfo.cs
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.csproj.CoreCompileInputs.cache
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.dll
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\refint\DepreciacionAppp.dll
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.pdb
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\ref\DepreciacionAppp.dll
+C:\Users\miese\Documents\DepreciacionAppp\bin\Debug\net9.0\DepreciacionAppp.exe
+C:\Users\miese\Documents\DepreciacionAppp\bin\Debug\net9.0\DepreciacionAppp.runtimeconfig.json
+C:\Users\miese\Documents\DepreciacionAppp\obj\Debug\net9.0\DepreciacionAppp.genruntimeconfig.cache
